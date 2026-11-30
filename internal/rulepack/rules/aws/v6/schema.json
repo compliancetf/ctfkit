@@ -1,6 +1,6 @@
 {
   "provider": "registry.terraform.io/hashicorp/aws",
-  "version": "6.73.0",
+  "version": "6.74.0",
   "resources": {
     "aws_agentregistry_registry": {
       "encryption_configuration": {
@@ -327,6 +327,7 @@
       "replica_mode": "string",
       "replicas": "list",
       "replicate_source_db": "string",
+      "replicate_source_db_cluster": "string",
       "resource_id": "string",
       "restore_to_point_in_time": {
         "restore_time": "string",
@@ -2627,6 +2628,11 @@
       "ipv6_ipam_pool_id": "string",
       "ipv6_netmask_length": "number",
       "main_route_table_id": "string",
+      "network_firewall_association": {
+        "firewall_arn": "string",
+        "firewall_mode": "string",
+        "firewall_onboarding_status": "string"
+      },
       "owner_id": "string",
       "region": "string",
       "tags": "map",
