@@ -1,6 +1,6 @@
 {
   "provider": "registry.terraform.io/hashicorp/aws",
-  "version": "6.74.0",
+  "version": "6.75.0",
   "resources": {
     "aws_agentregistry_registry": {
       "encryption_configuration": {
@@ -943,6 +943,11 @@
     },
     "aws_emr_studio": {
       "encryption_key_arn": "string"
+    },
+    "aws_eventbridgev2_event_bus": {
+      "encryption_configuration": {
+        "kms_key_identifier": "string"
+      }
     },
     "aws_finspace_kx_environment": {
       "kms_key_id": "string"
@@ -2579,6 +2584,11 @@
     "aws_storagegateway_tape_pool": {
       "retention_lock_time_in_days": "number",
       "retention_lock_type": "string"
+    },
+    "aws_timestreaminfluxdb_db_backup": {
+      "kms_key_id": "string",
+      "publicly_accessible": "bool",
+      "retention_days": "number"
     },
     "aws_timestreaminfluxdb_db_cluster": {
       "publicly_accessible": "bool"
